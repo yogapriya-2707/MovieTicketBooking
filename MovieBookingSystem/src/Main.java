@@ -79,12 +79,12 @@ public class Main {
             System.out.println(arr[1].getBookingId());
         }
         System.out.println("COMPARISON");
-        ScreenInterface [] arr = viewer1.getScreen();
         ScreenInterface [] arr1 = viewer1.getScreen();
-        if(arr[0].getTotalBill()>arr1[1].getTotalBill()){
+        ScreenInterface [] arr2 = viewer2.getScreen();
+        if(arr1[0].getTotalBill()>arr2[1].getTotalBill()){
             System.out.println("Viewer 1 paid more");
         }
-        else if(arr[1].getTotalBill()<arr1[1].getTotalBill()){
+        else if(arr1[1].getTotalBill()<arr2[1].getTotalBill()){
             System.out.println("Viewer 2 paid more");
         }
         else{
